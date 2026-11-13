@@ -1,0 +1,21 @@
+{
+  "name": "test-ripple",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "picocolors": "1.0.0",
+    "semver": "7.5.0",
+    "zod": "3.22.0"
+  },
+  "devDependencies": {
+    "@types/semver": "7.5.0",
+    "typescript": "5.4.5",
+    "vitest": "2.0.5"
+  }
+}
