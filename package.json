@@ -6,7 +6,8 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "slow": "node scripts/slow.mjs"
   },
   "dependencies": {
     "picocolors": "1.1.1",
