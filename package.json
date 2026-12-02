@@ -12,8 +12,8 @@
   "dependencies": {
     "picocolors": "1.1.1",
     "semver": "7.8.6",
-    "zod": "3.22.0",
-    "test-ripple-deno": "0.2.0"
+    "test-ripple-deno": "0.2.0",
+    "zod": "3.22.0"
   },
   "devDependencies": {
     "@types/semver": "7.8.0",
@@ -27,5 +27,5 @@
     "type": "git",
     "url": "git+https://github.com/LouisMazel/test-ripple.git"
   },
-  "packageManager": "pnpm@11.29.0"
+  "packageManager": "pnpm@12.25.1"
 }
