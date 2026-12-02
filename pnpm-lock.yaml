@@ -195,8 +195,8 @@ importers:
         specifier: 0.2.0
         version: 0.2.0
       zod:
-        specifier: 3.22.0
-        version: 3.22.0
+        specifier: 4.6.6
+        version: 4.6.6
     devDependencies:
       '@types/semver':
         specifier: 7.8.0
@@ -989,6 +989,9 @@ packages:
   zod@3.22.0:
     resolution: {integrity: sha512-y5KZY/ssf5n7hCGDGGtcJO/EBJEm5Pa+QQvFBeyMOtnFYOSflalxIFFvdaYevPhePcmcKC4aTbFkCcXN7D0O8Q==}
 
+  zod@4.6.6:
+    resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
+
 snapshots:
 
   '@ampproject/remapping@2.3.0':
@@ -1674,3 +1677,5 @@ snapshots:
       stackback: 0.0.2
 
   zod@3.22.0: {}
+
+  zod@4.6.6: {}
